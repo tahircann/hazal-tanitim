@@ -130,6 +130,8 @@
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
   footer .brand { font-size: 20px; }
   footer .brand img { width: 32px; height: 32px; }
+  footer nav.legal { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 8px 22px; font-weight: 600; }
+  footer address { flex-basis: 100%; font-style: normal; }
 
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
@@ -155,6 +157,8 @@
       <a href="#neler-var">Neler var?</a>
       <a href="#yoreler">Yöreler</a>
       <a href="#ustalar">Ustalar için</a>
+      <a href="/magaza/">Mağaza</a>
+      <a href="/iletisim/">İletişim</a>
     </nav>
   </div>
 </header>
@@ -167,7 +171,8 @@
         <h1>Anadolu’nun <em>ilmek ilmek</em> mirası, cebinde.</h1>
         <p class="lead">Hazal; yöresel ve geleneksel giyimi diken ustaları, o emeğe değer verenlerle buluşturan bir mobil uygulamadır. Bindallıdan cepkene, kına kıyafetinden abiyeye — her parçanın arkasında bir yöre, bir zanaat, bir usta var.</p>
         <div class="soon">
-          <span class="pill dark">Yakında iOS ve Android’de</span>
+          <a class="pill dark" href="/magaza/" style="text-decoration:none">Alışverişe başla</a>
+          <span class="pill line">Yakında iOS ve Android’de</span>
           <a class="pill line" href="#ustalar">Usta mısın?</a>
         </div>
       </div>
@@ -310,6 +315,15 @@
   <div class="wrap">
     <a class="brand" href="#"><img src="img/mark.png" alt="">HAZ<b>AL</b></a>
     <span>Anadolu’nun ilmek ilmek mirası · © 2026 Hazal</span>
+    <nav class="legal" aria-label="Sözleşmeler ve politikalar">
+      <a href="/magaza/">Mağaza</a>
+      <a href="/gizlilik/">Gizlilik ve Güvenlik Politikası</a>
+      <a href="/iptal-iade/">İptal ve İade Koşulları</a>
+      <a href="/teslimat/">Teslimat Koşulları</a>
+      <a href="/mesafeli-satis-sozlesmesi/">Mesafeli Satış Sözleşmesi</a>
+      <a href="/iletisim/">İletişim</a>
+    </nav>
+    <address>Süvari Mahallesi 1685. Sokak, Yılmaz Apartman No: 13, Daire No: 5, Etimesgut / Ankara · WhatsApp iletişim hattı: <a href="https://wa.me/905524000647" rel="noopener">0 (552) 400 06 47</a></address>
   </div>
 </footer>
 
